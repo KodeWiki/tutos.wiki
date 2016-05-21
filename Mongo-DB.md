@@ -1,4 +1,5 @@
 Downloading and installing mongo-db ( taken from [this video](https://www.youtube.com/watch?v=nMoscn8-620) )
+
 1. Download it from [this link](http://www.mongodb.org/download). Choose a stable release for the desired OS, and download the respective tar file (`.tgz` extension)
 2. unzip the newly downloaded file using `tar xvf <tar-file-name>.tgz` command
 3. Get into the new generated folder. There is a `bin` folder inside which contains all the desired executables. The executables mostly used are
