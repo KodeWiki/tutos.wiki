@@ -1,4 +1,4 @@
-Downloading and installing mongo-db (taken from [this video](https://www.youtube.com/watch?v=nMoscn8-620))
+### Downloading and installing mongo-db (taken from [this video](https://www.youtube.com/watch?v=nMoscn8-620))
 
 1. Download it from [this link](http://www.mongodb.org/download). Choose a stable release for the desired OS, and download the respective tar file (`.tgz` extension)
 2. unzip the newly downloaded file using `tar xvf <tar-file-name>.tgz` command
@@ -12,3 +12,7 @@ Downloading and installing mongo-db (taken from [this video](https://www.youtube
 8. Add `mongo` and `mongod` into path. First start `mongod` so that the server can be started then `mongo`. By default it uses a database called `test`. Just to test if every thing is working correctly
     1. `db.names.insert({‘name’:’Nishant’})`
     2. `db.names.find()` should return the newly inserted record.
+
+
+***
+
